@@ -1,0 +1,24 @@
+{
+  "name": "CheckOrderStatus",
+  "description": "Check the status of a customer order",
+  "fulfillmentCodeHook": { "enabled": true },
+  "slots": [
+    {
+      "name": "OrderId",
+      "slotTypeName": "AMAZON.AlphaNumeric",
+      "valueElicitationSetting": {
+        "slotConstraint": "Required",
+        "promptSpecification": {
+          "messageGroups": [{ "message": { "plainTextMessage": { "value": "What is your order ID?" } } }],
+          "maxRetries": 3
+        }
+      }
+    }
+  ],
+  "sampleUtterances": [
+    { "utterance": "Where is my order" },
+    { "utterance": "Check order status" },
+    { "utterance": "What is the status of order {OrderId}" },
+    { "utterance": "Order {OrderId} status" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ProductQuestion",
+  "description": "Answer questions about products",
+  "fulfillmentCodeHook": { "enabled": true },
+  "slots": [
+    {
+      "name": "ProductName",
+      "slotTypeName": "AMAZON.FreeFormInput",
+      "valueElicitationSetting": {
+        "slotConstraint": "Optional",
+        "promptSpecification": {
+          "messageGroups": [{ "message": { "plainTextMessage": { "value": "Which product are you asking about?" } } }],
+          "maxRetries": 2
+        }
+      }
+    }
+  ],
+  "sampleUtterances": [
+    { "utterance": "Tell me about {ProductName}" },
+    { "utterance": "Is {ProductName} in stock" },
+    { "utterance": "What are the specs of {ProductName}" },
+    { "utterance": "Do you have {ProductName}" }
+  ]
+}

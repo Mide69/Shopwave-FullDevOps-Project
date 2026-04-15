@@ -1,0 +1,35 @@
+{
+  "name": "InitiateReturn",
+  "description": "Start a return or refund for an order",
+  "fulfillmentCodeHook": { "enabled": true },
+  "slots": [
+    {
+      "name": "OrderId",
+      "slotTypeName": "AMAZON.AlphaNumeric",
+      "valueElicitationSetting": {
+        "slotConstraint": "Required",
+        "promptSpecification": {
+          "messageGroups": [{ "message": { "plainTextMessage": { "value": "Which order would you like to return?" } } }],
+          "maxRetries": 3
+        }
+      }
+    },
+    {
+      "name": "ReturnReason",
+      "slotTypeName": "AMAZON.FreeFormInput",
+      "valueElicitationSetting": {
+        "slotConstraint": "Optional",
+        "promptSpecification": {
+          "messageGroups": [{ "message": { "plainTextMessage": { "value": "What is the reason for the return?" } } }],
+          "maxRetries": 2
+        }
+      }
+    }
+  ],
+  "sampleUtterances": [
+    { "utterance": "I want to return my order" },
+    { "utterance": "Initiate a return" },
+    { "utterance": "Return order {OrderId}" },
+    { "utterance": "I need a refund" }
+  ]
+}

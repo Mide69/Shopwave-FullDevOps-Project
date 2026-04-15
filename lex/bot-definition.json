@@ -1,0 +1,22 @@
+{
+  "name": "ShopWaveBot",
+  "description": "ShopWave customer service bot powered by Amazon Lex v2",
+  "idleSessionTTLInSeconds": 300,
+  "roleArn": "arn:aws:iam::123456789012:role/shopwave-lex-role",
+  "dataPrivacy": { "childDirected": false },
+  "botLocales": [
+    {
+      "localeId": "en_US",
+      "nluConfidenceThreshold": 0.4,
+      "voiceSettings": { "voiceId": "Joanna", "engine": "neural" },
+      "intents": [
+        "CheckOrderStatus",
+        "TrackPackage",
+        "InitiateReturn",
+        "ProductQuestion",
+        "HumanHandoff",
+        "FallbackIntent"
+      ]
+    }
+  ]
+}

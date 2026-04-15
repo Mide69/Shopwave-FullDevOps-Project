@@ -1,0 +1,23 @@
+{
+  "name": "TrackPackage",
+  "description": "Track a shipped package by tracking number",
+  "fulfillmentCodeHook": { "enabled": true },
+  "slots": [
+    {
+      "name": "TrackingNumber",
+      "slotTypeName": "AMAZON.AlphaNumeric",
+      "valueElicitationSetting": {
+        "slotConstraint": "Required",
+        "promptSpecification": {
+          "messageGroups": [{ "message": { "plainTextMessage": { "value": "Please provide your tracking number." } } }],
+          "maxRetries": 3
+        }
+      }
+    }
+  ],
+  "sampleUtterances": [
+    { "utterance": "Track my package" },
+    { "utterance": "Where is my shipment" },
+    { "utterance": "Track {TrackingNumber}" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "HumanHandoff",
+  "description": "Transfer the customer to a human agent",
+  "fulfillmentCodeHook": { "enabled": true },
+  "slots": [],
+  "sampleUtterances": [
+    { "utterance": "Talk to a human" },
+    { "utterance": "Connect me to an agent" },
+    { "utterance": "I want to speak to someone" },
+    { "utterance": "Human please" },
+    { "utterance": "Live agent" }
+  ]
+}

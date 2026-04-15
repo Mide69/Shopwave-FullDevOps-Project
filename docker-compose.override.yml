@@ -1,0 +1,37 @@
+version: "3.9"
+
+# Local development overrides — hot reload, debug ports, verbose logging
+services:
+  user-service:
+    volumes:
+      - ./apps/user-service/src:/app/src
+    environment:
+      NODE_ENV: development
+    command: ["node", "--watch", "src/index.js"]
+
+  product-service:
+    volumes:
+      - ./apps/product-service/src:/app/src
+    environment:
+      NODE_ENV: development
+    command: ["node", "--watch", "src/index.js"]
+
+  order-service:
+    volumes:
+      - ./apps/order-service/src:/app/src
+    environment:
+      NODE_ENV: development
+    command: ["node", "--watch", "src/index.js"]
+
+  notification-service:
+    volumes:
+      - ./apps/notification-service/src:/app/src
+    environment:
+      NODE_ENV: development
+    command: ["node", "--watch", "src/index.js"]
+
+  frontend:
+    volumes:
+      - ./apps/frontend/src:/app/src
+    environment:
+      NODE_ENV: development
